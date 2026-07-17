@@ -7,8 +7,8 @@ import os
 from pathlib import Path
 
 import click
-from substrateinterface import Keypair
-from bittensor import wallet, async_subtensor
+from bittensor_wallet import Keypair
+from bittensor import Wallet as wallet, AsyncSubtensor as async_subtensor
 
 from babelbit.utils.settings import get_settings
 logger = getLogger(__name__)
